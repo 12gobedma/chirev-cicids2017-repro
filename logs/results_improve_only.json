@@ -1,0 +1,668 @@
+{
+  "mode": "improve_only",
+  "config": {
+    "sample_frac": 1.0,
+    "k_features": 40,
+    "beta": 0.75,
+    "n_bins": 10,
+    "rf_trees": 100,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "test_size": 0.3
+  },
+  "environment": {
+    "timestamp": "2026-12-22T13:47:25",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_count": 8,
+    "ram_gb": 50.99,
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "git_commit": "not_a_git_repo"
+  },
+  "data_meta": {
+    "raw_rows": 2830743,
+    "cleaned_rows": 2827876,
+    "dropped_rare_rows": 68,
+    "used_rows": 2827808,
+    "dropped_constant_features": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "remaining_features": 69,
+    "class_counts": {
+      "Benign": 2271320,
+      "DoS": 251712,
+      "Probe": 158804,
+      "DDoS": 128025,
+      "Brute force": 13832,
+      "Web attack": 2159,
+      "Botnet": 1956
+    }
+  },
+  "runs": {
+    "RF_after_chirev_balanced": [
+      {
+        "seed": 0,
+        "accuracy": 99.8761,
+        "precision_macro": 97.6411,
+        "recall_macro": 95.8372,
+        "f1_macro": 96.6913,
+        "f1_weighted": 99.8754,
+        "train_time_sec": 156.574,
+        "test_time_sec": 2.495,
+        "per_class_recall": {
+          "Benign": 99.92,
+          "DoS": 99.82,
+          "Probe": 99.59,
+          "DDoS": 99.97,
+          "Brute force": 99.81,
+          "Botnet": 77.0,
+          "Web attack": 94.75
+        },
+        "confusion_matrix": [
+          [
+            680865,
+            166,
+            286,
+            1,
+            0,
+            66,
+            12
+          ],
+          [
+            127,
+            75381,
+            3,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            181,
+            14,
+            47444,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            11,
+            2,
+            0,
+            38394,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            4142,
+            0,
+            1
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            452,
+            0
+          ],
+          [
+            33,
+            1,
+            0,
+            0,
+            0,
+            0,
+            614
+          ]
+        ]
+      },
+      {
+        "seed": 1,
+        "accuracy": 99.8741,
+        "precision_macro": 97.9704,
+        "recall_macro": 95.9608,
+        "f1_macro": 96.9102,
+        "f1_weighted": 99.8733,
+        "train_time_sec": 157.367,
+        "test_time_sec": 2.451,
+        "per_class_recall": {
+          "Benign": 99.92,
+          "DoS": 99.83,
+          "Probe": 99.54,
+          "DDoS": 99.98,
+          "Brute force": 99.81,
+          "Botnet": 76.66,
+          "Web attack": 95.99
+        },
+        "confusion_matrix": [
+          [
+            680855,
+            168,
+            300,
+            5,
+            0,
+            64,
+            4
+          ],
+          [
+            129,
+            75384,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            207,
+            9,
+            47424,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            9,
+            0,
+            0,
+            38398,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            4142,
+            0,
+            0
+          ],
+          [
+            137,
+            0,
+            0,
+            0,
+            0,
+            450,
+            0
+          ],
+          [
+            23,
+            1,
+            2,
+            0,
+            0,
+            0,
+            622
+          ]
+        ]
+      },
+      {
+        "seed": 2,
+        "accuracy": 99.8752,
+        "precision_macro": 98.0954,
+        "recall_macro": 95.6745,
+        "f1_macro": 96.8012,
+        "f1_weighted": 99.8742,
+        "train_time_sec": 160.818,
+        "test_time_sec": 2.728,
+        "per_class_recall": {
+          "Benign": 99.92,
+          "DoS": 99.84,
+          "Probe": 99.56,
+          "DDoS": 99.96,
+          "Brute force": 99.93,
+          "Botnet": 75.3,
+          "Web attack": 95.22
+        },
+        "confusion_matrix": [
+          [
+            680864,
+            184,
+            287,
+            1,
+            1,
+            56,
+            3
+          ],
+          [
+            121,
+            75391,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            198,
+            10,
+            47430,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            13,
+            1,
+            0,
+            38393,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            4147,
+            0,
+            0
+          ],
+          [
+            145,
+            0,
+            0,
+            0,
+            0,
+            442,
+            0
+          ],
+          [
+            30,
+            0,
+            1,
+            0,
+            0,
+            0,
+            617
+          ]
+        ]
+      }
+    ],
+    "RF_after_std_chi2_beta05": [
+      {
+        "seed": 0,
+        "accuracy": 99.8815,
+        "precision_macro": 97.8633,
+        "recall_macro": 96.462,
+        "f1_macro": 97.133,
+        "f1_weighted": 99.881,
+        "train_time_sec": 190.787,
+        "test_time_sec": 2.735,
+        "per_class_recall": {
+          "Benign": 99.93,
+          "DoS": 99.8,
+          "Probe": 99.58,
+          "DDoS": 99.97,
+          "Brute force": 99.86,
+          "Botnet": 78.88,
+          "Web attack": 97.22
+        },
+        "confusion_matrix": [
+          [
+            680900,
+            136,
+            287,
+            2,
+            0,
+            69,
+            2
+          ],
+          [
+            145,
+            75363,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            184,
+            12,
+            47443,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            11,
+            1,
+            0,
+            38395,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            4144,
+            0,
+            1
+          ],
+          [
+            124,
+            0,
+            0,
+            0,
+            0,
+            463,
+            0
+          ],
+          [
+            15,
+            2,
+            1,
+            0,
+            0,
+            0,
+            630
+          ]
+        ]
+      },
+      {
+        "seed": 1,
+        "accuracy": 99.8747,
+        "precision_macro": 97.774,
+        "recall_macro": 96.2713,
+        "f1_macro": 96.9875,
+        "f1_weighted": 99.8741,
+        "train_time_sec": 185.184,
+        "test_time_sec": 2.912,
+        "per_class_recall": {
+          "Benign": 99.92,
+          "DoS": 99.8,
+          "Probe": 99.53,
+          "DDoS": 99.98,
+          "Brute force": 99.95,
+          "Botnet": 77.34,
+          "Web attack": 97.38
+        },
+        "confusion_matrix": [
+          [
+            680869,
+            143,
+            302,
+            7,
+            0,
+            73,
+            2
+          ],
+          [
+            147,
+            75364,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            211,
+            11,
+            47416,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            9,
+            0,
+            0,
+            38398,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            4148,
+            0,
+            0
+          ],
+          [
+            133,
+            0,
+            0,
+            0,
+            0,
+            454,
+            0
+          ],
+          [
+            13,
+            2,
+            2,
+            0,
+            0,
+            0,
+            631
+          ]
+        ]
+      },
+      {
+        "seed": 2,
+        "accuracy": 99.8791,
+        "precision_macro": 98.0489,
+        "recall_macro": 96.1514,
+        "f1_macro": 97.0437,
+        "f1_weighted": 99.8783,
+        "train_time_sec": 191.553,
+        "test_time_sec": 2.507,
+        "per_class_recall": {
+          "Benign": 99.92,
+          "DoS": 99.83,
+          "Probe": 99.55,
+          "DDoS": 99.96,
+          "Brute force": 99.9,
+          "Botnet": 76.66,
+          "Web attack": 97.22
+        },
+        "confusion_matrix": [
+          [
+            680883,
+            162,
+            287,
+            2,
+            0,
+            62,
+            0
+          ],
+          [
+            122,
+            75387,
+            3,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            202,
+            9,
+            47428,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            13,
+            1,
+            0,
+            38393,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            4146,
+            0,
+            0
+          ],
+          [
+            137,
+            0,
+            0,
+            0,
+            0,
+            450,
+            0
+          ],
+          [
+            15,
+            2,
+            1,
+            0,
+            0,
+            0,
+            630
+          ]
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "RF_after_chirev_balanced": {
+      "accuracy": {
+        "mean": 99.8751,
+        "std": 0.001
+      },
+      "precision_macro": {
+        "mean": 97.9023,
+        "std": 0.2347
+      },
+      "recall_macro": {
+        "mean": 95.8242,
+        "std": 0.1436
+      },
+      "f1_macro": {
+        "mean": 96.8009,
+        "std": 0.1095
+      },
+      "f1_weighted": {
+        "mean": 99.8743,
+        "std": 0.0011
+      },
+      "train_time_sec": {
+        "mean": 158.253,
+        "std": 2.2565
+      },
+      "test_time_sec": {
+        "mean": 2.558,
+        "std": 0.1489
+      }
+    },
+    "RF_after_std_chi2_beta05": {
+      "accuracy": {
+        "mean": 99.8784,
+        "std": 0.0034
+      },
+      "precision_macro": {
+        "mean": 97.8954,
+        "std": 0.1402
+      },
+      "recall_macro": {
+        "mean": 96.2949,
+        "std": 0.1566
+      },
+      "f1_macro": {
+        "mean": 97.0547,
+        "std": 0.0734
+      },
+      "f1_weighted": {
+        "mean": 99.8778,
+        "std": 0.0035
+      },
+      "train_time_sec": {
+        "mean": 189.1747,
+        "std": 3.4772
+      },
+      "test_time_sec": {
+        "mean": 2.718,
+        "std": 0.203
+      }
+    }
+  },
+  "selected_features_seed0": [
+    "Avg Bwd Segment Size",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Packet Length Std",
+    "Average Packet Size",
+    "Packet Length Mean",
+    "Bwd Packet Length Max",
+    "Packet Length Variance",
+    "Idle Mean",
+    "Fwd IAT Std",
+    "Idle Max",
+    "Max Packet Length",
+    "Flow IAT Max",
+    "Fwd IAT Max",
+    "Idle Min",
+    "Flow IAT Std",
+    "Flow Duration",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Init_Win_bytes_forward",
+    "Bwd IAT Std",
+    "Destination Port",
+    "PSH Flag Count",
+    "Bwd IAT Mean",
+    "Bwd IAT Max",
+    "FIN Flag Count",
+    "Bwd IAT Total",
+    "ACK Flag Count",
+    "Idle Std",
+    "Init_Win_bytes_backward",
+    "Fwd Packets/s",
+    "Flow Packets/s",
+    "URG Flag Count",
+    "Fwd Packet Length Mean",
+    "Avg Fwd Segment Size",
+    "Fwd PSH Flags",
+    "SYN Flag Count",
+    "Fwd Packet Length Max",
+    "Flow IAT Mean",
+    "Flow IAT Min"
+  ]
+}

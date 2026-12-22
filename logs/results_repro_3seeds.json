@@ -1,0 +1,1358 @@
+﻿{
+    "mode":  "repro",
+    "config":  {
+                   "sample_frac":  1.0,
+                   "k_features":  40,
+                   "beta":  0.75,
+                   "n_bins":  10,
+                   "rf_trees":  100,
+                   "seeds":  [
+                                 0,
+                                 1,
+                                 2
+                             ],
+                   "test_size":  0.3
+               },
+    "environment":  {
+                        "timestamp":  "2026-12-12T06:40:48",
+                        "os":  "Linux-6.6.159+-x86_64-with-glibc2.39",
+                        "cpu":  "Intel(R) Xeon(R) CPU @ 2.20GHz",
+                        "cpu_count":  8,
+                        "ram_gb":  50.99,
+                        "python":  "3.13.18",
+                        "numpy":  "2.4.6",
+                        "pandas":  "2.2.3",
+                        "scikit_learn":  "1.6.1",
+                        "git_commit":  "not_a_git_repo"
+                    },
+    "data_meta":  {
+                      "raw_rows":  2830743,
+                      "cleaned_rows":  2827876,
+                      "dropped_rare_rows":  68,
+                      "used_rows":  2827808,
+                      "dropped_constant_features":  [
+                                                        "Bwd PSH Flags",
+                                                        "Bwd URG Flags",
+                                                        "Fwd Avg Bytes/Bulk",
+                                                        "Fwd Avg Packets/Bulk",
+                                                        "Fwd Avg Bulk Rate",
+                                                        "Bwd Avg Bytes/Bulk",
+                                                        "Bwd Avg Packets/Bulk",
+                                                        "Bwd Avg Bulk Rate"
+                                                    ],
+                      "remaining_features":  69,
+                      "class_counts":  {
+                                           "Benign":  2271320,
+                                           "DoS":  251712,
+                                           "Probe":  158804,
+                                           "DDoS":  128025,
+                                           "Brute force":  13832,
+                                           "Web attack":  2159,
+                                           "Botnet":  1956
+                                       }
+                  },
+    "runs":  {
+                 "DT_before_chirev":  [
+                                          {
+                                              "seed":  0,
+                                              "accuracy":  99.8666,
+                                              "precision_macro":  96.7379,
+                                              "recall_macro":  97.3876,
+                                              "f1_macro":  97.0568,
+                                              "f1_weighted":  99.8668,
+                                              "train_time_sec":  213.71,
+                                              "test_time_sec":  0.131,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.92,
+                                                                       "DoS":  99.85,
+                                                                       "Probe":  99.28,
+                                                                       "DDoS":  99.98,
+                                                                       "Brute force":  99.9,
+                                                                       "Botnet":  84.33,
+                                                                       "Web attack":  98.46
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680836,
+                                                                           130,
+                                                                           291,
+                                                                           7,
+                                                                           3,
+                                                                           118,
+                                                                           11
+                                                                       ],
+                                                                       [
+                                                                           102,
+                                                                           75399,
+                                                                           9,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           4
+                                                                       ],
+                                                                       [
+                                                                           334,
+                                                                           10,
+                                                                           47296,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           6,
+                                                                           0,
+                                                                           0,
+                                                                           38401,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           2,
+                                                                           1,
+                                                                           0,
+                                                                           0,
+                                                                           4146,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           92,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           495,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           8,
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           638
+                                                                       ]
+                                                                   ]
+                                          },
+                                          {
+                                              "seed":  1,
+                                              "accuracy":  99.8627,
+                                              "precision_macro":  97.0434,
+                                              "recall_macro":  97.218,
+                                              "f1_macro":  97.1301,
+                                              "f1_weighted":  99.8627,
+                                              "train_time_sec":  190.588,
+                                              "test_time_sec":  0.121,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.92,
+                                                                       "DoS":  99.84,
+                                                                       "Probe":  99.25,
+                                                                       "DDoS":  99.97,
+                                                                       "Brute force":  99.95,
+                                                                       "Botnet":  83.13,
+                                                                       "Web attack":  98.46
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680828,
+                                                                           137,
+                                                                           307,
+                                                                           8,
+                                                                           3,
+                                                                           98,
+                                                                           15
+                                                                       ],
+                                                                       [
+                                                                           112,
+                                                                           75395,
+                                                                           6,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           345,
+                                                                           8,
+                                                                           47285,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           3
+                                                                       ],
+                                                                       [
+                                                                           11,
+                                                                           0,
+                                                                           0,
+                                                                           38396,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           4148,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           99,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           488,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           5,
+                                                                           1,
+                                                                           2,
+                                                                           0,
+                                                                           2,
+                                                                           0,
+                                                                           638
+                                                                       ]
+                                                                   ]
+                                          },
+                                          {
+                                              "seed":  2,
+                                              "accuracy":  99.8598,
+                                              "precision_macro":  96.4562,
+                                              "recall_macro":  96.7598,
+                                              "f1_macro":  96.6062,
+                                              "f1_weighted":  99.86,
+                                              "train_time_sec":  212.432,
+                                              "test_time_sec":  0.129,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.91,
+                                                                       "DoS":  99.85,
+                                                                       "Probe":  99.28,
+                                                                       "DDoS":  99.98,
+                                                                       "Brute force":  99.9,
+                                                                       "Botnet":  80.24,
+                                                                       "Web attack":  98.15
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680800,
+                                                                           161,
+                                                                           284,
+                                                                           7,
+                                                                           4,
+                                                                           131,
+                                                                           9
+                                                                       ],
+                                                                       [
+                                                                           100,
+                                                                           75402,
+                                                                           9,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           3
+                                                                       ],
+                                                                       [
+                                                                           335,
+                                                                           7,
+                                                                           47298,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           6,
+                                                                           0,
+                                                                           0,
+                                                                           38401,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           3,
+                                                                           1,
+                                                                           0,
+                                                                           0,
+                                                                           4146,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           116,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           471,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           9,
+                                                                           1,
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           636
+                                                                       ]
+                                                                   ]
+                                          }
+                                      ],
+                 "DT_after_chirev":  [
+                                         {
+                                             "seed":  0,
+                                             "accuracy":  99.8528,
+                                             "precision_macro":  95.636,
+                                             "recall_macro":  95.8491,
+                                             "f1_macro":  95.7412,
+                                             "f1_weighted":  99.8529,
+                                             "train_time_sec":  115.555,
+                                             "test_time_sec":  0.144,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.91,
+                                                                      "DoS":  99.85,
+                                                                      "Probe":  99.29,
+                                                                      "DDoS":  99.98,
+                                                                      "Brute force":  99.95,
+                                                                      "Botnet":  82.45,
+                                                                      "Web attack":  89.51
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680777,
+                                                                          138,
+                                                                          290,
+                                                                          13,
+                                                                          2,
+                                                                          116,
+                                                                          60
+                                                                      ],
+                                                                      [
+                                                                          98,
+                                                                          75403,
+                                                                          8,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          5
+                                                                      ],
+                                                                      [
+                                                                          331,
+                                                                          9,
+                                                                          47301,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          6,
+                                                                          0,
+                                                                          0,
+                                                                          38401,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          0,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          4148,
+                                                                          0,
+                                                                          1
+                                                                      ],
+                                                                      [
+                                                                          103,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          484,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          64,
+                                                                          4,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          580
+                                                                      ]
+                                                                  ]
+                                         },
+                                         {
+                                             "seed":  1,
+                                             "accuracy":  99.8521,
+                                             "precision_macro":  96.2505,
+                                             "recall_macro":  96.1631,
+                                             "f1_macro":  96.2067,
+                                             "f1_weighted":  99.852,
+                                             "train_time_sec":  114.708,
+                                             "test_time_sec":  0.142,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.91,
+                                                                      "DoS":  99.83,
+                                                                      "Probe":  99.26,
+                                                                      "DDoS":  99.98,
+                                                                      "Brute force":  99.95,
+                                                                      "Botnet":  81.77,
+                                                                      "Web attack":  92.44
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680787,
+                                                                          142,
+                                                                          308,
+                                                                          9,
+                                                                          2,
+                                                                          106,
+                                                                          42
+                                                                      ],
+                                                                      [
+                                                                          121,
+                                                                          75387,
+                                                                          6,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          342,
+                                                                          6,
+                                                                          47289,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          4
+                                                                      ],
+                                                                      [
+                                                                          9,
+                                                                          0,
+                                                                          0,
+                                                                          38398,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          1,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          4148,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          107,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          480,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          45,
+                                                                          3,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          599
+                                                                      ]
+                                                                  ]
+                                         },
+                                         {
+                                             "seed":  2,
+                                             "accuracy":  99.8536,
+                                             "precision_macro":  96.1311,
+                                             "recall_macro":  95.7735,
+                                             "f1_macro":  95.95,
+                                             "f1_weighted":  99.8534,
+                                             "train_time_sec":  119.824,
+                                             "test_time_sec":  0.148,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.91,
+                                                                      "DoS":  99.85,
+                                                                      "Probe":  99.29,
+                                                                      "DDoS":  99.98,
+                                                                      "Brute force":  99.93,
+                                                                      "Botnet":  80.41,
+                                                                      "Web attack":  91.05
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680792,
+                                                                          159,
+                                                                          284,
+                                                                          5,
+                                                                          4,
+                                                                          99,
+                                                                          53
+                                                                      ],
+                                                                      [
+                                                                          100,
+                                                                          75397,
+                                                                          14,
+                                                                          0,
+                                                                          1,
+                                                                          0,
+                                                                          2
+                                                                      ],
+                                                                      [
+                                                                          328,
+                                                                          8,
+                                                                          47304,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          1
+                                                                      ],
+                                                                      [
+                                                                          8,
+                                                                          0,
+                                                                          0,
+                                                                          38399,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          3,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          4147,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          115,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          472,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          55,
+                                                                          1,
+                                                                          2,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          590
+                                                                      ]
+                                                                  ]
+                                         }
+                                     ],
+                 "RF_before_chirev":  [
+                                          {
+                                              "seed":  0,
+                                              "accuracy":  99.8769,
+                                              "precision_macro":  97.8306,
+                                              "recall_macro":  96.0682,
+                                              "f1_macro":  96.8973,
+                                              "f1_weighted":  99.8761,
+                                              "train_time_sec":  214.042,
+                                              "test_time_sec":  1.845,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.93,
+                                                                       "DoS":  99.78,
+                                                                       "Probe":  99.58,
+                                                                       "DDoS":  99.96,
+                                                                       "Brute force":  99.86,
+                                                                       "Botnet":  76.15,
+                                                                       "Web attack":  97.22
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680896,
+                                                                           143,
+                                                                           286,
+                                                                           2,
+                                                                           0,
+                                                                           67,
+                                                                           2
+                                                                       ],
+                                                                       [
+                                                                           160,
+                                                                           75349,
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           3
+                                                                       ],
+                                                                       [
+                                                                           186,
+                                                                           13,
+                                                                           47440,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           2
+                                                                       ],
+                                                                       [
+                                                                           13,
+                                                                           1,
+                                                                           0,
+                                                                           38393,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           5,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           4144,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           140,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           447,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           15,
+                                                                           3,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           630
+                                                                       ]
+                                                                   ]
+                                          },
+                                          {
+                                              "seed":  1,
+                                              "accuracy":  99.8697,
+                                              "precision_macro":  97.8777,
+                                              "recall_macro":  96.0485,
+                                              "f1_macro":  96.908,
+                                              "f1_weighted":  99.8689,
+                                              "train_time_sec":  215.164,
+                                              "test_time_sec":  1.784,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.92,
+                                                                       "DoS":  99.78,
+                                                                       "Probe":  99.52,
+                                                                       "DDoS":  99.95,
+                                                                       "Brute force":  99.86,
+                                                                       "Botnet":  75.64,
+                                                                       "Web attack":  97.69
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680876,
+                                                                           147,
+                                                                           300,
+                                                                           4,
+                                                                           0,
+                                                                           68,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           166,
+                                                                           75345,
+                                                                           2,
+                                                                           1,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           219,
+                                                                           9,
+                                                                           47410,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           3
+                                                                       ],
+                                                                       [
+                                                                           17,
+                                                                           4,
+                                                                           0,
+                                                                           38386,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           6,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           4144,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           143,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           444,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           11,
+                                                                           2,
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           633
+                                                                       ]
+                                                                   ]
+                                          },
+                                          {
+                                              "seed":  2,
+                                              "accuracy":  99.8749,
+                                              "precision_macro":  98.146,
+                                              "recall_macro":  96.0843,
+                                              "f1_macro":  97.0444,
+                                              "f1_weighted":  99.874,
+                                              "train_time_sec":  231.153,
+                                              "test_time_sec":  1.868,
+                                              "per_class_recall":  {
+                                                                       "Benign":  99.92,
+                                                                       "DoS":  99.81,
+                                                                       "Probe":  99.54,
+                                                                       "DDoS":  99.96,
+                                                                       "Brute force":  99.88,
+                                                                       "Botnet":  75.64,
+                                                                       "Web attack":  97.84
+                                                                   },
+                                              "confusion_matrix":  [
+                                                                       [
+                                                                           680877,
+                                                                           170,
+                                                                           287,
+                                                                           3,
+                                                                           0,
+                                                                           59,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           144,
+                                                                           75367,
+                                                                           0,
+                                                                           2,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           206,
+                                                                           10,
+                                                                           47424,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           1
+                                                                       ],
+                                                                       [
+                                                                           14,
+                                                                           2,
+                                                                           0,
+                                                                           38391,
+                                                                           0,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           5,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           4145,
+                                                                           0,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           143,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           444,
+                                                                           0
+                                                                       ],
+                                                                       [
+                                                                           13,
+                                                                           1,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           0,
+                                                                           634
+                                                                       ]
+                                                                   ]
+                                          }
+                                      ],
+                 "RF_after_chirev":  [
+                                         {
+                                             "seed":  0,
+                                             "accuracy":  99.8706,
+                                             "precision_macro":  97.2176,
+                                             "recall_macro":  95.6226,
+                                             "f1_macro":  96.3751,
+                                             "f1_weighted":  99.8699,
+                                             "train_time_sec":  177.56,
+                                             "test_time_sec":  2.494,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.92,
+                                                                      "DoS":  99.78,
+                                                                      "Probe":  99.57,
+                                                                      "DDoS":  99.96,
+                                                                      "Brute force":  99.86,
+                                                                      "Botnet":  77.51,
+                                                                      "Web attack":  92.75
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680863,
+                                                                          145,
+                                                                          288,
+                                                                          2,
+                                                                          0,
+                                                                          64,
+                                                                          34
+                                                                      ],
+                                                                      [
+                                                                          157,
+                                                                          75351,
+                                                                          3,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          3
+                                                                      ],
+                                                                      [
+                                                                          189,
+                                                                          12,
+                                                                          47438,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ],
+                                                                      [
+                                                                          13,
+                                                                          1,
+                                                                          0,
+                                                                          38393,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          5,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          4144,
+                                                                          0,
+                                                                          1
+                                                                      ],
+                                                                      [
+                                                                          132,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          455,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          46,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          601
+                                                                      ]
+                                                                  ]
+                                         },
+                                         {
+                                             "seed":  1,
+                                             "accuracy":  99.8706,
+                                             "precision_macro":  97.5653,
+                                             "recall_macro":  95.7186,
+                                             "f1_macro":  96.5982,
+                                             "f1_weighted":  99.8699,
+                                             "train_time_sec":  181.573,
+                                             "test_time_sec":  2.523,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.92,
+                                                                      "DoS":  99.81,
+                                                                      "Probe":  99.53,
+                                                                      "DDoS":  99.97,
+                                                                      "Brute force":  99.88,
+                                                                      "Botnet":  78.02,
+                                                                      "Web attack":  92.9
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680861,
+                                                                          143,
+                                                                          301,
+                                                                          5,
+                                                                          0,
+                                                                          65,
+                                                                          21
+                                                                      ],
+                                                                      [
+                                                                          146,
+                                                                          75367,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          214,
+                                                                          9,
+                                                                          47416,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ],
+                                                                      [
+                                                                          11,
+                                                                          0,
+                                                                          0,
+                                                                          38396,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          5,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          4145,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          129,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          458,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          42,
+                                                                          2,
+                                                                          2,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          602
+                                                                      ]
+                                                                  ]
+                                         },
+                                         {
+                                             "seed":  2,
+                                             "accuracy":  99.8717,
+                                             "precision_macro":  97.7775,
+                                             "recall_macro":  95.4097,
+                                             "f1_macro":  96.5106,
+                                             "f1_weighted":  99.8708,
+                                             "train_time_sec":  197.975,
+                                             "test_time_sec":  2.518,
+                                             "per_class_recall":  {
+                                                                      "Benign":  99.92,
+                                                                      "DoS":  99.82,
+                                                                      "Probe":  99.54,
+                                                                      "DDoS":  99.96,
+                                                                      "Brute force":  99.9,
+                                                                      "Botnet":  75.81,
+                                                                      "Web attack":  92.9
+                                                                  },
+                                             "confusion_matrix":  [
+                                                                      [
+                                                                          680864,
+                                                                          167,
+                                                                          287,
+                                                                          3,
+                                                                          0,
+                                                                          53,
+                                                                          22
+                                                                      ],
+                                                                      [
+                                                                          132,
+                                                                          75381,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          1
+                                                                      ],
+                                                                      [
+                                                                          205,
+                                                                          10,
+                                                                          47424,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          2
+                                                                      ],
+                                                                      [
+                                                                          13,
+                                                                          1,
+                                                                          0,
+                                                                          38393,
+                                                                          0,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          4,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          4146,
+                                                                          0,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          142,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          445,
+                                                                          0
+                                                                      ],
+                                                                      [
+                                                                          44,
+                                                                          1,
+                                                                          1,
+                                                                          0,
+                                                                          0,
+                                                                          0,
+                                                                          602
+                                                                      ]
+                                                                  ]
+                                         }
+                                     ]
+             },
+    "summary":  {
+                    "DT_before_chirev":  {
+                                             "accuracy":  {
+                                                              "mean":  99.863,
+                                                              "std":  0.0034
+                                                          },
+                                             "precision_macro":  {
+                                                                     "mean":  96.7458,
+                                                                     "std":  0.2937
+                                                                 },
+                                             "recall_macro":  {
+                                                                  "mean":  97.1218,
+                                                                  "std":  0.3248
+                                                              },
+                                             "f1_macro":  {
+                                                              "mean":  96.931,
+                                                              "std":  0.2837
+                                                          },
+                                             "f1_weighted":  {
+                                                                 "mean":  99.8632,
+                                                                 "std":  0.0034
+                                                             },
+                                             "train_time_sec":  {
+                                                                    "mean":  205.5767,
+                                                                    "std":  12.9963
+                                                                },
+                                             "test_time_sec":  {
+                                                                   "mean":  0.127,
+                                                                   "std":  0.0053
+                                                               }
+                                         },
+                    "DT_after_chirev":  {
+                                            "accuracy":  {
+                                                             "mean":  99.8528,
+                                                             "std":  0.0008
+                                                         },
+                                            "precision_macro":  {
+                                                                    "mean":  96.0059,
+                                                                    "std":  0.3258
+                                                                },
+                                            "recall_macro":  {
+                                                                 "mean":  95.9286,
+                                                                 "std":  0.2066
+                                                             },
+                                            "f1_macro":  {
+                                                             "mean":  95.966,
+                                                             "std":  0.2332
+                                                         },
+                                            "f1_weighted":  {
+                                                                "mean":  99.8528,
+                                                                "std":  0.0007
+                                                            },
+                                            "train_time_sec":  {
+                                                                   "mean":  116.6957,
+                                                                   "std":  2.7421
+                                                               },
+                                            "test_time_sec":  {
+                                                                  "mean":  0.1447,
+                                                                  "std":  0.0031
+                                                              }
+                                        },
+                    "RF_before_chirev":  {
+                                             "accuracy":  {
+                                                              "mean":  99.8738,
+                                                              "std":  0.0037
+                                                          },
+                                             "precision_macro":  {
+                                                                     "mean":  97.9514,
+                                                                     "std":  0.1701
+                                                                 },
+                                             "recall_macro":  {
+                                                                  "mean":  96.067,
+                                                                  "std":  0.0179
+                                                              },
+                                             "f1_macro":  {
+                                                              "mean":  96.9499,
+                                                              "std":  0.082
+                                                          },
+                                             "f1_weighted":  {
+                                                                 "mean":  99.873,
+                                                                 "std":  0.0037
+                                                             },
+                                             "train_time_sec":  {
+                                                                    "mean":  220.1197,
+                                                                    "std":  9.5716
+                                                                },
+                                             "test_time_sec":  {
+                                                                   "mean":  1.8323,
+                                                                   "std":  0.0434
+                                                               }
+                                         },
+                    "RF_after_chirev":  {
+                                            "accuracy":  {
+                                                             "mean":  99.871,
+                                                             "std":  0.0006
+                                                         },
+                                            "precision_macro":  {
+                                                                    "mean":  97.5201,
+                                                                    "std":  0.2827
+                                                                },
+                                            "recall_macro":  {
+                                                                 "mean":  95.5836,
+                                                                 "std":  0.1581
+                                                             },
+                                            "f1_macro":  {
+                                                             "mean":  96.4946,
+                                                             "std":  0.1124
+                                                         },
+                                            "f1_weighted":  {
+                                                                "mean":  99.8702,
+                                                                "std":  0.0005
+                                                            },
+                                            "train_time_sec":  {
+                                                                   "mean":  185.7027,
+                                                                   "std":  10.8159
+                                                               },
+                                            "test_time_sec":  {
+                                                                  "mean":  2.5117,
+                                                                  "std":  0.0155
+                                                              }
+                                        }
+                },
+    "per_class_recall_summary":  {
+                                     "DT_before_chirev":  {
+                                                              "Benign":  {
+                                                                             "mean":  99.9167,
+                                                                             "std":  0.0058
+                                                                         },
+                                                              "DoS":  {
+                                                                          "mean":  99.8467,
+                                                                          "std":  0.0058
+                                                                      },
+                                                              "Probe":  {
+                                                                            "mean":  99.27,
+                                                                            "std":  0.0173
+                                                                        },
+                                                              "DDoS":  {
+                                                                           "mean":  99.9767,
+                                                                           "std":  0.0058
+                                                                       },
+                                                              "Brute force":  {
+                                                                                  "mean":  99.9167,
+                                                                                  "std":  0.0289
+                                                                              },
+                                                              "Botnet":  {
+                                                                             "mean":  82.5667,
+                                                                             "std":  2.1024
+                                                                         },
+                                                              "Web attack":  {
+                                                                                 "mean":  98.3567,
+                                                                                 "std":  0.179
+                                                                             }
+                                                          },
+                                     "DT_after_chirev":  {
+                                                             "Benign":  {
+                                                                            "mean":  99.91,
+                                                                            "std":  0
+                                                                        },
+                                                             "DoS":  {
+                                                                         "mean":  99.8433,
+                                                                         "std":  0.0115
+                                                                     },
+                                                             "Probe":  {
+                                                                           "mean":  99.28,
+                                                                           "std":  0.0173
+                                                                       },
+                                                             "DDoS":  {
+                                                                          "mean":  99.98,
+                                                                          "std":  0
+                                                                      },
+                                                             "Brute force":  {
+                                                                                 "mean":  99.9433,
+                                                                                 "std":  0.0115
+                                                                             },
+                                                             "Botnet":  {
+                                                                            "mean":  81.5433,
+                                                                            "std":  1.0387
+                                                                        },
+                                                             "Web attack":  {
+                                                                                "mean":  91,
+                                                                                "std":  1.4656
+                                                                            }
+                                                         },
+                                     "RF_before_chirev":  {
+                                                              "Benign":  {
+                                                                             "mean":  99.9233,
+                                                                             "std":  0.0058
+                                                                         },
+                                                              "DoS":  {
+                                                                          "mean":  99.79,
+                                                                          "std":  0.0173
+                                                                      },
+                                                              "Probe":  {
+                                                                            "mean":  99.5467,
+                                                                            "std":  0.0306
+                                                                        },
+                                                              "DDoS":  {
+                                                                           "mean":  99.9567,
+                                                                           "std":  0.0058
+                                                                       },
+                                                              "Brute force":  {
+                                                                                  "mean":  99.8667,
+                                                                                  "std":  0.0115
+                                                                              },
+                                                              "Botnet":  {
+                                                                             "mean":  75.81,
+                                                                             "std":  0.2944
+                                                                         },
+                                                              "Web attack":  {
+                                                                                 "mean":  97.5833,
+                                                                                 "std":  0.3235
+                                                                             }
+                                                          },
+                                     "RF_after_chirev":  {
+                                                             "Benign":  {
+                                                                            "mean":  99.92,
+                                                                            "std":  0
+                                                                        },
+                                                             "DoS":  {
+                                                                         "mean":  99.8033,
+                                                                         "std":  0.0208
+                                                                     },
+                                                             "Probe":  {
+                                                                           "mean":  99.5467,
+                                                                           "std":  0.0208
+                                                                       },
+                                                             "DDoS":  {
+                                                                          "mean":  99.9633,
+                                                                          "std":  0.0058
+                                                                      },
+                                                             "Brute force":  {
+                                                                                 "mean":  99.88,
+                                                                                 "std":  0.02
+                                                                             },
+                                                             "Botnet":  {
+                                                                            "mean":  77.1133,
+                                                                            "std":  1.1572
+                                                                        },
+                                                             "Web attack":  {
+                                                                                "mean":  92.85,
+                                                                                "std":  0.0866
+                                                                            }
+                                                         }
+                                 },
+    "selected_features_seed0":  [
+                                    "Avg Bwd Segment Size",
+                                    "Bwd Packet Length Mean",
+                                    "Bwd Packet Length Std",
+                                    "Packet Length Std",
+                                    "Average Packet Size",
+                                    "Packet Length Mean",
+                                    "Bwd Packet Length Max",
+                                    "Packet Length Variance",
+                                    "Idle Mean",
+                                    "Fwd IAT Std",
+                                    "Idle Max",
+                                    "Max Packet Length",
+                                    "Flow IAT Max",
+                                    "Fwd IAT Max",
+                                    "Idle Min",
+                                    "Flow IAT Std",
+                                    "Flow Duration",
+                                    "Fwd IAT Total",
+                                    "Fwd IAT Mean",
+                                    "Init_Win_bytes_forward",
+                                    "Bwd IAT Std",
+                                    "Destination Port",
+                                    "PSH Flag Count",
+                                    "Bwd IAT Mean",
+                                    "Bwd IAT Max",
+                                    "FIN Flag Count",
+                                    "Bwd IAT Total",
+                                    "ACK Flag Count",
+                                    "Idle Std",
+                                    "Init_Win_bytes_backward",
+                                    "Fwd Packets/s",
+                                    "Flow Packets/s",
+                                    "URG Flag Count",
+                                    "Fwd Packet Length Mean",
+                                    "Avg Fwd Segment Size",
+                                    "Fwd PSH Flags",
+                                    "SYN Flag Count",
+                                    "Fwd Packet Length Max",
+                                    "Flow IAT Mean",
+                                    "Flow IAT Min"
+                                ]
+}
